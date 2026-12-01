@@ -54,8 +54,7 @@ These include:
 
 -   **Building Search:** Search and discover campus buildings and
     facilities.
--   **Daily Planner:** Organize destinations, stops and daily
-    activities.
+-   **Daily Destination Planner:** Optimize the user's journey by organizing               destinations and intermediate stops in the most time-efficient sequence, starting      from their current location.
 -   **Avatar Customization:** Personalize the appearance of the user's
     avatar.
 -   **Settings:** Manage application preferences and features, including
